@@ -10180,5 +10180,14 @@
         "title_similarity": 100
       }
     ]
+  },
+  {
+    "syoboi_tid": 8116,
+    "category": 1,
+    "first_year": 2026,
+    "first_month": 12,
+    "reason": "no_title_match",
+    "candidate_bgm_count": 0,
+    "candidate_bgm_ids": []
   }
 ]
