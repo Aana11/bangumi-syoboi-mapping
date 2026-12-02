@@ -2,21 +2,21 @@
   "schema_version": 1,
   "sources": {
     "bangumi": {
-      "archive": "dump-2026-11-24.210413Z.zip",
-      "sha256": "e42c5d06186db4f793f3aab098400772310eed16add70f2191b407af75255d3f",
-      "created_at": "2026-11-24T21:04:13Z"
+      "archive": "dump-2026-12-01.210431Z.zip",
+      "sha256": "cd6ba0de0589d6362e48ac28dca825f929911abab59e65aeb610d333ed589483",
+      "created_at": "2026-12-01T21:04:32Z"
     },
     "syoboi": {
-      "titles": 8123,
-      "latest_upstream_edit": "2026-12-01 14:00:34"
+      "titles": 8125,
+      "latest_upstream_edit": "2026-12-02 22:14:50"
     }
   },
   "bangumi_anime": {
-    "total": 31431,
+    "total": 31483,
     "matched": 6116
   },
   "syoboi_by_category": {
-    "1": 160,
+    "1": 161,
     "2": 340,
     "3": 434,
     "4": 299,
@@ -24,12 +24,12 @@
     "6": 12,
     "7": 435,
     "8": 986,
-    "10": 5234
+    "10": 5235
   },
   "syoboi_anime": {
-    "total": 5829,
+    "total": 5831,
     "matched": 5478,
-    "unmatched": 351
+    "unmatched": 353
   },
   "syoboi_mixed_movies": {
     "total": 986,
@@ -41,9 +41,9 @@
   "mapped_pairs": 6141,
   "match_methods": {
     "manual": 115,
-    "exact": 3960,
+    "exact": 3964,
     "normalized": 498,
-    "title_and_air_month": 368,
+    "title_and_air_month": 364,
     "alias_and_month": 162,
     "official_site": 296,
     "month_boundary": 22,
@@ -63,9 +63,9 @@
     "live_action_confirmed": 63,
     "missing_premiere_month": 27,
     "movie_review": 278,
-    "no_title_match": 172,
+    "no_title_match": 173,
     "premiere_month_mismatch_or_missing": 14,
-    "title_review": 93
+    "title_review": 94
   },
   "by_year": {
     "1960": {
@@ -379,9 +379,9 @@
       "unmatched": 6
     },
     "2026": {
-      "total": 305,
+      "total": 307,
       "matched": 300,
-      "unmatched": 5
+      "unmatched": 7
     },
     "2027": {
       "total": 17,
@@ -392,8 +392,8 @@
   "current_quarter": {
     "year": 2026,
     "quarter": 4,
-    "total": 80,
+    "total": 82,
     "matched": 79,
-    "unmatched": 1
+    "unmatched": 3
   }
 }

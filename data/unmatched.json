@@ -10189,5 +10189,31 @@
     "reason": "no_title_match",
     "candidate_bgm_count": 0,
     "candidate_bgm_ids": []
+  },
+  {
+    "syoboi_tid": 8124,
+    "category": 1,
+    "first_year": 2026,
+    "first_month": 12,
+    "reason": "title_review",
+    "candidate_bgm_count": 1,
+    "candidate_bgm_ids": [
+      545695
+    ],
+    "title_candidates": [
+      {
+        "bgm_id": 545695,
+        "title_similarity": 85
+      }
+    ]
+  },
+  {
+    "syoboi_tid": 8125,
+    "category": 1,
+    "first_year": 2026,
+    "first_month": 12,
+    "reason": "no_title_match",
+    "candidate_bgm_count": 0,
+    "candidate_bgm_ids": []
   }
 ]
