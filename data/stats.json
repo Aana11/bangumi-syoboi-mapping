@@ -7,8 +7,8 @@
       "created_at": "2026-12-01T21:04:32Z"
     },
     "syoboi": {
-      "titles": 8126,
-      "latest_upstream_edit": "2026-12-04 01:21:17"
+      "titles": 8127,
+      "latest_upstream_edit": "2026-12-04 15:45:06"
     }
   },
   "bangumi_anime": {
@@ -22,13 +22,13 @@
     "4": 299,
     "5": 223,
     "6": 12,
-    "7": 435,
+    "7": 436,
     "8": 986,
     "10": 5235
   },
   "syoboi_anime": {
-    "total": 5832,
-    "matched": 5479,
+    "total": 5833,
+    "matched": 5480,
     "unmatched": 353
   },
   "syoboi_mixed_movies": {
@@ -38,9 +38,9 @@
     "verified_live_action": 63,
     "review_pending": 278
   },
-  "mapped_pairs": 6142,
+  "mapped_pairs": 6143,
   "match_methods": {
-    "manual": 115,
+    "manual": 116,
     "exact": 3964,
     "normalized": 498,
     "title_and_air_month": 365,
@@ -379,8 +379,8 @@
       "unmatched": 6
     },
     "2026": {
-      "total": 307,
-      "matched": 300,
+      "total": 308,
+      "matched": 301,
       "unmatched": 7
     },
     "2027": {
@@ -393,7 +393,7 @@
     "year": 2026,
     "quarter": 4,
     "total": 82,
-    "matched": 79,
-    "unmatched": 3
+    "matched": 80,
+    "unmatched": 2
   }
 }
