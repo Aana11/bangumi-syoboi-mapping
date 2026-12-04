@@ -293,13 +293,19 @@ def title_review(syoboi, anime):
         return {}
     names = {bgm_id: work_titles((item.title, *item.aliases)) for bgm_id, item in anime.items()}
     fragments = defaultdict(set)
+    subtitles = defaultdict(list)
     for bgm_id, aliases in names.items():
+        item = anime[bgm_id]
+        prefix, _, subtitle = normalize(item.title).partition(":")
+        if prefix and subtitle and item.month:
+            subtitles[item.month, subtitle].append(bgm_id)
         for alias in aliases:
             for fragment in title_fragments(alias):
                 fragments[fragment].add(bgm_id)
 
     review = {}
     for tid, item in syoboi.items():
+        exact_subtitles = subtitles.get((item.premiere, normalize(item.title)), ())
         queries = work_titles((item.title, item.english_title, item.short_title))
         useful_fragments = {fragment for query in queries for fragment in title_fragments(query)}
         shared = Counter(
@@ -311,6 +317,8 @@ def title_review(syoboi, anime):
         for bgm_id, count in sorted(shared.items(), key=lambda pair: (-pair[1], pair[0]))[:32]:
             if count < 2:
                 break
+            if bgm_id in exact_subtitles:
+                continue
             score = max(
                 SequenceMatcher(None, query, name, autojunk=False).ratio()
                 for query in queries for name in names[bgm_id]
@@ -318,9 +326,14 @@ def title_review(syoboi, anime):
             nearby = dates_agree(item, anime[bgm_id])
             if score >= (0.68 if nearby else 0.84):
                 ranked.append((score, nearby, bgm_id))
-        if ranked:
-            review[tid] = [
+        if exact_subtitles or ranked:
+            subtitle_rows = [
+                {"bgm_id": bgm_id, "subtitle_and_month": True}
+                for bgm_id in sorted(exact_subtitles)[:3]
+            ]
+            ranked.sort(key=lambda row: (-row[1], -row[0], row[2]))
+            review[tid] = subtitle_rows + [
                 {"bgm_id": bgm_id, "title_similarity": round(score * 100)}
-                for score, _, bgm_id in sorted(ranked, key=lambda row: (-row[1], -row[0], row[2]))[:3]
+                for score, _, bgm_id in ranked[:3 - len(subtitle_rows)]
             ]
     return review

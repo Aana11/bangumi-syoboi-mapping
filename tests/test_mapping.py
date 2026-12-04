@@ -44,6 +44,33 @@ class MappingTests(unittest.TestCase):
         self.assertEqual([row["reason"] for row in unmatched], ["title_review", "ambiguous_or_reserved"])
         self.assertEqual(unmatched[0]["title_candidates"][0]["bgm_id"], 30)
 
+    def test_complete_subtitle_and_same_premiere_month_only_add_a_review_candidate(self):
+        series = "〈物語〉シリーズ オフ&モンスターシーズン"
+        subtitle = "業物語 かれんオウガ"
+        older = replace(syo(7110, series, month=7), year=2024)
+        current = syo(8116, subtitle, month=12)
+        for colon in (":", "："):
+            with self.subTest(colon=colon):
+                title = f"{series}{colon}{subtitle}"
+                methods, unmatched = match(
+                    [older, current],
+                    [
+                        bgm(475354, series, "2024-07"),
+                        bgm(567936, title, "2026-12"),
+                        bgm(20, title, "2026-11"),
+                        bgm(30, title, None),
+                        bgm(40, f"{title} 後編", "2026-12"),
+                    ],
+                )
+                self.assertEqual(methods, {(7110, 475354): "exact"})
+                self.assertEqual(len(unmatched), 1)
+                self.assertEqual(unmatched[0]["syoboi_tid"], 8116)
+                self.assertEqual(unmatched[0]["reason"], "title_review")
+                self.assertEqual(unmatched[0]["candidate_bgm_ids"], [567936])
+                self.assertEqual(unmatched[0]["title_candidates"], [
+                    {"bgm_id": 567936, "subtitle_and_month": True},
+                ])
+
     def test_duplicates_in_either_source_are_ambiguous(self):
         methods, unmatched = match(
             [syo(1, "Duplicate"), syo(2, "Duplicate"), syo(3, "Other")],
