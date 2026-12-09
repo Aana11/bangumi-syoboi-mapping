@@ -5549,28 +5549,6 @@
     "candidate_bgm_ids": []
   },
   {
-    "syoboi_tid": 4376,
-    "category": 10,
-    "first_year": 2016,
-    "first_month": 10,
-    "reason": "title_review",
-    "candidate_bgm_count": 2,
-    "candidate_bgm_ids": [
-      208347,
-      209643
-    ],
-    "title_candidates": [
-      {
-        "bgm_id": 208347,
-        "title_similarity": 100
-      },
-      {
-        "bgm_id": 209643,
-        "title_similarity": 100
-      }
-    ]
-  },
-  {
     "syoboi_tid": 4380,
     "category": 10,
     "first_year": 2016,
@@ -6051,23 +6029,6 @@
     "reason": "no_title_match",
     "candidate_bgm_count": 0,
     "candidate_bgm_ids": []
-  },
-  {
-    "syoboi_tid": 4753,
-    "category": 10,
-    "first_year": 2017,
-    "first_month": 10,
-    "reason": "title_review",
-    "candidate_bgm_count": 1,
-    "candidate_bgm_ids": [
-      101269
-    ],
-    "title_candidates": [
-      {
-        "bgm_id": 101269,
-        "title_similarity": 100
-      }
-    ]
   },
   {
     "syoboi_tid": 4774,
