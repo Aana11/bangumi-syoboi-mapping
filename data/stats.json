@@ -2,49 +2,49 @@
   "schema_version": 1,
   "sources": {
     "bangumi": {
-      "archive": "dump-2026-12-08.210335Z.zip",
-      "sha256": "14ab1b09d039aa5c5d2274c6ace8c94c4c6f51b210e76d8ae863c7a7cb5d5eb0",
-      "created_at": "2026-12-08T21:03:35Z"
+      "archive": "dump-2026-12-15.210342Z.zip",
+      "sha256": "3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65",
+      "created_at": "2026-12-15T21:03:43Z"
     },
     "syoboi": {
-      "titles": 8157,
-      "latest_upstream_edit": "2026-12-15 07:06:14"
+      "titles": 8160,
+      "latest_upstream_edit": "2026-12-16 13:45:08"
     }
   },
   "bangumi_anime": {
-    "total": 31609,
-    "matched": 6149
+    "total": 31656,
+    "matched": 6151
   },
   "syoboi_by_category": {
-    "1": 190,
+    "1": 192,
     "2": 340,
     "3": 434,
     "4": 299,
     "5": 223,
     "6": 12,
     "7": 436,
-    "8": 986,
+    "8": 987,
     "10": 5237
   },
   "syoboi_anime": {
-    "total": 5863,
-    "matched": 5512,
+    "total": 5865,
+    "matched": 5514,
     "unmatched": 351
   },
   "syoboi_mixed_movies": {
-    "total": 986,
+    "total": 987,
     "matched": 645,
-    "unmatched": 341,
-    "verified_live_action": 63,
+    "unmatched": 342,
+    "verified_live_action": 64,
     "review_pending": 278
   },
-  "mapped_pairs": 6175,
+  "mapped_pairs": 6177,
   "match_methods": {
     "manual": 116,
-    "exact": 3986,
-    "normalized": 497,
-    "title_and_air_month": 374,
-    "alias_and_month": 162,
+    "exact": 3991,
+    "normalized": 499,
+    "title_and_air_month": 368,
+    "alias_and_month": 163,
     "official_site": 297,
     "month_boundary": 22,
     "episode_sequence": 166,
@@ -60,7 +60,7 @@
     "ambiguous_or_reserved": 5,
     "cast_review": 31,
     "episode_review": 9,
-    "live_action_confirmed": 63,
+    "live_action_confirmed": 64,
     "missing_premiere_month": 27,
     "movie_review": 278,
     "no_title_match": 173,
@@ -384,8 +384,8 @@
       "unmatched": 7
     },
     "2027": {
-      "total": 46,
-      "matched": 46,
+      "total": 48,
+      "matched": 48,
       "unmatched": 0
     }
   },
