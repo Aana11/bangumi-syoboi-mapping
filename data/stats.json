@@ -2,18 +2,18 @@
   "schema_version": 1,
   "sources": {
     "bangumi": {
-      "archive": "dump-2026-12-15.210342Z.zip",
-      "sha256": "3a537c772b25d7a8c2d5e7d9805a9034106986c2533ec4af6c5e41f0c12aee65",
-      "created_at": "2026-12-15T21:03:43Z"
+      "archive": "dump-2026-12-22.210341Z.zip",
+      "sha256": "a1f1b5bbaf14646d9d36e6b184608dc23d4fa165820d57c08fb890dbae503029",
+      "created_at": "2026-12-22T21:03:42Z"
     },
     "syoboi": {
-      "titles": 8174,
-      "latest_upstream_edit": "2026-12-22 06:32:43"
+      "titles": 8176,
+      "latest_upstream_edit": "2026-12-23 05:57:18"
     }
   },
   "bangumi_anime": {
-    "total": 31656,
-    "matched": 6163
+    "total": 31699,
+    "matched": 6164
   },
   "syoboi_by_category": {
     "1": 194,
@@ -23,29 +23,29 @@
     "5": 223,
     "6": 12,
     "7": 437,
-    "8": 991,
-    "10": 5244
+    "8": 992,
+    "10": 5245
   },
   "syoboi_anime": {
-    "total": 5875,
-    "matched": 5522,
+    "total": 5876,
+    "matched": 5523,
     "unmatched": 353
   },
   "syoboi_mixed_movies": {
-    "total": 991,
+    "total": 992,
     "matched": 649,
-    "unmatched": 342,
+    "unmatched": 343,
     "verified_live_action": 64,
-    "review_pending": 278
+    "review_pending": 279
   },
-  "mapped_pairs": 6189,
+  "mapped_pairs": 6190,
   "match_methods": {
     "manual": 116,
-    "exact": 3994,
+    "exact": 3995,
     "normalized": 499,
     "title_and_air_month": 370,
-    "alias_and_month": 163,
-    "official_site": 302,
+    "alias_and_month": 164,
+    "official_site": 301,
     "month_boundary": 22,
     "episode_sequence": 166,
     "programme_page": 16,
@@ -62,7 +62,7 @@
     "episode_review": 9,
     "live_action_confirmed": 64,
     "missing_premiere_month": 27,
-    "movie_review": 278,
+    "movie_review": 279,
     "no_title_match": 175,
     "premiere_month_mismatch_or_missing": 14,
     "title_review": 92
@@ -79,8 +79,8 @@
       "unmatched": 0
     },
     "1965": {
-      "total": 1,
-      "matched": 1,
+      "total": 2,
+      "matched": 2,
       "unmatched": 0
     },
     "1967": {
