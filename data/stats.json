@@ -8,7 +8,7 @@
     },
     "syoboi": {
       "titles": 8176,
-      "latest_upstream_edit": "2026-12-23 05:57:18"
+      "latest_upstream_edit": "2026-12-24 04:08:51"
     }
   },
   "bangumi_anime": {
@@ -16,7 +16,7 @@
     "matched": 6164
   },
   "syoboi_by_category": {
-    "1": 194,
+    "1": 193,
     "2": 340,
     "3": 434,
     "4": 299,
@@ -24,7 +24,7 @@
     "6": 12,
     "7": 437,
     "8": 992,
-    "10": 5245
+    "10": 5246
   },
   "syoboi_anime": {
     "total": 5876,

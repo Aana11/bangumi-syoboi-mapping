@@ -8,7 +8,7 @@ Automatically maintained anime ID mappings between Bangumi and Syoboi Calendar. 
 
 <!-- mapping-stats:start -->
 
-Bangumi Archive 快照 2026-12-22T21:03:42Z · Syoboi 上游最近编辑 2026-12-23 05:57:18
+Bangumi Archive 快照 2026-12-22T21:03:42Z · Syoboi 上游最近编辑 2026-12-24 04:08:51
 
 | 范围 | Syoboi TID | 已关联 | 待关联 | 覆盖率 |
 | --- | ---: | ---: | ---: | ---: |
