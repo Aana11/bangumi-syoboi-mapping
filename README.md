@@ -8,17 +8,17 @@ Automatically maintained anime ID mappings between Bangumi and Syoboi Calendar. 
 
 <!-- mapping-stats:start -->
 
-Bangumi Archive 快照 2026-12-22T21:03:42Z · Syoboi 上游最近编辑 2026-12-24 04:08:51
+Bangumi Archive 快照 2026-12-22T21:03:42Z · Syoboi 上游最近编辑 2026-12-25 04:23:40
 
 | 范围 | Syoboi TID | 已关联 | 待关联 | 覆盖率 |
 | --- | ---: | ---: | ---: | ---: |
-| 全部历史动画 | 5,876 | 5,523 | 353 | 93.99% |
+| 全部历史动画 | 5,877 | 5,524 | 353 | 93.99% |
 | 当季 2026 Q4 | 86 | 82 | 4 | 95.35% |
 | 2026 | 312 | 303 | 9 | 97.12% |
 | 2025 | 290 | 284 | 6 | 97.93% |
 | 2024 | 272 | 260 | 12 | 95.59% |
 
-采集了 Syoboi 全分类 **8,176** 个 TID，对照 Bangumi Archive **31,699** 个动画条目，生成 **6,190** 对 ID。
+采集了 Syoboi 全分类 **8,177** 个 TID，对照 Bangumi Archive **31,699** 个动画条目，生成 **6,191** 对 ID。
 混合电影分类有 **992** 个 TID，其中 **649** 个已关联动画，**64** 个已确认真人电影，**279** 个待核。
 
 <!-- mapping-stats:end -->
