@@ -10166,7 +10166,7 @@
   },
   {
     "syoboi_tid": 8125,
-    "category": 1,
+    "category": 10,
     "first_year": 2026,
     "first_month": 12,
     "reason": "no_title_match",
@@ -10225,5 +10225,14 @@
         "title_similarity": 100
       }
     ]
+  },
+  {
+    "syoboi_tid": 8179,
+    "category": 1,
+    "first_year": 2027,
+    "first_month": 1,
+    "reason": "no_title_match",
+    "candidate_bgm_count": 0,
+    "candidate_bgm_ids": []
   }
 ]
