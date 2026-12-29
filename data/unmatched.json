@@ -330,7 +330,7 @@
     "cast_candidates": [
       {
         "bgm_id": 473769,
-        "matched_credits": 5
+        "matched_credits": 6
       }
     ],
     "title_candidates": [
@@ -10241,10 +10241,11 @@
     "first_year": 2027,
     "first_month": 1,
     "reason": "title_review",
-    "candidate_bgm_count": 2,
+    "candidate_bgm_count": 3,
     "candidate_bgm_ids": [
       474905,
-      699479
+      699479,
+      741275
     ],
     "title_candidates": [
       {
@@ -10254,7 +10255,20 @@
       {
         "bgm_id": 474905,
         "title_similarity": 95
+      },
+      {
+        "bgm_id": 741275,
+        "title_similarity": 85
       }
     ]
+  },
+  {
+    "syoboi_tid": 8187,
+    "category": 8,
+    "first_year": 2007,
+    "first_month": 8,
+    "reason": "live_action_confirmed",
+    "candidate_bgm_count": 0,
+    "candidate_bgm_ids": []
   }
 ]

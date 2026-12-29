@@ -2,51 +2,51 @@
   "schema_version": 1,
   "sources": {
     "bangumi": {
-      "archive": "dump-2026-12-22.210341Z.zip",
-      "sha256": "a1f1b5bbaf14646d9d36e6b184608dc23d4fa165820d57c08fb890dbae503029",
-      "created_at": "2026-12-22T21:03:42Z"
+      "archive": "dump-2026-12-29.210402Z.zip",
+      "sha256": "22c3875b0bed602e41e8ecdda6a45694bce3f8e26a82e004c4f18456d1059e03",
+      "created_at": "2026-12-29T21:04:03Z"
     },
     "syoboi": {
-      "titles": 8185,
-      "latest_upstream_edit": "2026-12-29 03:35:27"
+      "titles": 8187,
+      "latest_upstream_edit": "2026-12-30 00:33:22"
     }
   },
   "bangumi_anime": {
-    "total": 31699,
-    "matched": 6170
+    "total": 31726,
+    "matched": 6171
   },
   "syoboi_by_category": {
-    "1": 171,
+    "1": 168,
     "2": 340,
     "3": 434,
     "4": 299,
     "5": 224,
     "6": 12,
     "7": 437,
-    "8": 992,
-    "10": 5276
+    "8": 993,
+    "10": 5280
   },
   "syoboi_anime": {
-    "total": 5884,
-    "matched": 5529,
+    "total": 5885,
+    "matched": 5530,
     "unmatched": 355
   },
   "syoboi_mixed_movies": {
-    "total": 992,
+    "total": 993,
     "matched": 649,
-    "unmatched": 343,
-    "verified_live_action": 64,
+    "unmatched": 344,
+    "verified_live_action": 65,
     "review_pending": 279
   },
-  "mapped_pairs": 6196,
+  "mapped_pairs": 6197,
   "match_methods": {
     "manual": 116,
-    "exact": 4000,
+    "exact": 4001,
     "normalized": 499,
     "title_and_air_month": 370,
     "alias_and_month": 164,
-    "official_site": 301,
-    "month_boundary": 22,
+    "official_site": 300,
+    "month_boundary": 23,
     "episode_sequence": 166,
     "programme_page": 16,
     "cast_and_work": 44,
@@ -60,7 +60,7 @@
     "ambiguous_or_reserved": 5,
     "cast_review": 31,
     "episode_review": 9,
-    "live_action_confirmed": 64,
+    "live_action_confirmed": 65,
     "missing_premiere_month": 27,
     "movie_review": 279,
     "no_title_match": 176,
@@ -219,8 +219,8 @@
       "unmatched": 2
     },
     "1994": {
-      "total": 26,
-      "matched": 23,
+      "total": 27,
+      "matched": 24,
       "unmatched": 3
     },
     "1995": {
