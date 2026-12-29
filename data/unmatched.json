@@ -7949,8 +7949,8 @@
   {
     "syoboi_tid": 6191,
     "category": 8,
-    "first_year": 2021,
-    "first_month": 12,
+    "first_year": 2020,
+    "first_month": 8,
     "reason": "movie_review",
     "candidate_bgm_count": 0,
     "candidate_bgm_ids": []
@@ -10234,5 +10234,27 @@
     "reason": "no_title_match",
     "candidate_bgm_count": 0,
     "candidate_bgm_ids": []
+  },
+  {
+    "syoboi_tid": 8185,
+    "category": 1,
+    "first_year": 2027,
+    "first_month": 1,
+    "reason": "title_review",
+    "candidate_bgm_count": 2,
+    "candidate_bgm_ids": [
+      474905,
+      699479
+    ],
+    "title_candidates": [
+      {
+        "bgm_id": 699479,
+        "title_similarity": 72
+      },
+      {
+        "bgm_id": 474905,
+        "title_similarity": 95
+      }
+    ]
   }
 ]
