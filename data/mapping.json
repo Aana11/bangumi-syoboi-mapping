@@ -24798,5 +24798,29 @@
   {
     "bgm_id": 589104,
     "syoboi_tid": 8191
+  },
+  {
+    "bgm_id": 701566,
+    "syoboi_tid": 8192
+  },
+  {
+    "bgm_id": 702455,
+    "syoboi_tid": 8193
+  },
+  {
+    "bgm_id": 475065,
+    "syoboi_tid": 8194
+  },
+  {
+    "bgm_id": 699064,
+    "syoboi_tid": 8195
+  },
+  {
+    "bgm_id": 735023,
+    "syoboi_tid": 8196
+  },
+  {
+    "bgm_id": 720033,
+    "syoboi_tid": 8197
   }
 ]
